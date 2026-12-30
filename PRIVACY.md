@@ -1,6 +1,6 @@
 # Privacy policy of Daily Prayer
 
-Last changed: December 26, 2026
+Last changed: December 29, 2026
 
 **The app does not collect anything about you.** There is no account, no advertising, no tracking, and no server of ours that your prayers go to.
 
@@ -14,8 +14,8 @@ If you have your phone's own backup on, it includes this data: iCloud Backup on 
 
 ## The internet
 
-- The app downloads its word study and two Bibles once, from GitHub. As with any download, GitHub sees your internet address. Nothing you wrote is sent. See [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-- Links to websites open in your browser, where the policy of that website applies.
+- The app downloads its word study and two Bibles once, from GitHub. It also looks there for a newer list of songs when it opens, at most every 6 hours. As with any download, GitHub sees your internet address. Nothing you wrote is sent. See [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- Links to websites, lyrics and music open in your browser or in the app for them, where the policy of that website or app applies.
 
 ## Sharing
 
