@@ -1,6 +1,6 @@
 # Texts for the Daily Prayer app
 
-Daily Prayer downloads `study-1.db` once, for its word study and for two of its Bibles. It is an open file: anyone may get it, copy it, and use it under the licenses below.
+Daily Prayer downloads `study-2.db` once, for its word study and for two of its Bibles. Versions before 2.16 use `study-1.db`, which has fewer texts. Both are open files: anyone may get them, copy them, and use them under the licenses below.
 
 ## What is in it
 
@@ -8,7 +8,7 @@ One SQLite table, `files`, with a `name` and `data`. Each `data` is UTF-8 text, 
 
 ```python
 import sqlite3, zlib
-db = sqlite3.connect("study-1.db")
+db = sqlite3.connect("study-2.db")
 for name, data in db.execute("SELECT name, data FROM files"):
     print(name, len(zlib.decompress(data)))
 ```
@@ -22,5 +22,13 @@ for name, data in db.execute("SELECT name, data FROM files"):
 | [STEP Bible](https://www.stepbible.org/) data | STEP Bible, Tyndale House, Cambridge | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Selected and rearranged |
 | [UBS dictionaries](https://github.com/ubsicap/ubs-open-license) of Biblical Hebrew and New Testament Greek | © United Bible Societies, 2023 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Selected and rearranged; also used for the word families |
 | Translation Words, shortened | The original work by unfoldingWord is available from [unfoldingword.org/utw](https://www.unfoldingword.org/utw). © unfoldingWord | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Without the advice for translators, the stories and the number lists |
+
+These are in `study-2.db` too. They are in the public domain, and shown in the app with some changes in layout:
+
+- Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament* (1906)
+- *International Standard Bible Encyclopedia*, James Orr, general editor (1915)
+- *Nave's Topical Bible*, Orville J. Nave (1896)
+- Robert B. Girdlestone, *Synonyms of the Old Testament* (1871)
+- Richard Chenevix Trench, *Synonyms of the New Testament* (first published 1854)
 
 The parts made from CC BY-SA works are under CC BY-SA 4.0 too. unfoldingWord® is a registered trademark of unfoldingWord.
